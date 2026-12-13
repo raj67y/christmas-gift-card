@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Win a $750 Christmas Shopping Gift Card | Holiday Promotion (USA)</title>
+<meta name="description" content="Enter for a chance to win a $750 Christmas shopping gift card. Online participation for U.S. residents. No purchase necessary. Eligibility and official promotion terms apply.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Win a $750 Christmas Shopping Gift Card!">
+<meta property="og:description" content="Get a chance to win a $750 shopping gift card this Christmas. U.S. residents only.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0a0a0a; --ink:#141414; --panel:#1a1a1a; --line:#2a2a2a;
+  --white:#fff; --muted:#b9b9b9;
+  --green:#1faa59; --green-d:#138a45; --green-glow:rgba(31,170,89,.55);
+  --red:#d92b3a; --red-d:#a81a28;
+  --gold:#f5d98a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:'Figtree',system-ui,sans-serif;background:var(--black);color:var(--white);line-height:1.6;overflow-x:hidden}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* Snow */
+#snow{position:fixed;inset:0;pointer-events:none;z-index:1}
+.flake{position:absolute;top:-10px;color:#fff;opacity:.8;animation:fall linear infinite;user-select:none}
+@keyframes fall{to{transform:translate3d(var(--dx,30px),105vh,0)}}
+
+/* Top disclosure + nav */
+.notice{background:#000;border-bottom:1px solid var(--line);font-size:.78rem;color:var(--muted);text-align:center;padding:6px 12px;position:relative;z-index:5}
+header{position:sticky;top:0;z-index:50;background:rgba(10,10,10,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:800;font-size:1.2rem;text-decoration:none}
+.logo i{width:30px;height:30px;border-radius:8px;background:var(--red);display:grid;place-items:center;font-style:normal;box-shadow:0 0 14px rgba(217,43,58,.6)}
+.menu{display:flex;gap:26px;list-style:none;align-items:center}
+.menu a{text-decoration:none;color:var(--muted);font-weight:500;transition:color .2s}
+.menu a:hover{color:#fff}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;width:44px;height:44px;cursor:pointer;color:#fff}
+.burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:#fff;margin:auto;position:relative;transition:.25s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(180deg,#27c46a,var(--green-d));color:#fff;font:700 1.1rem 'Figtree',sans-serif;letter-spacing:.03em;text-decoration:none;padding:18px 38px;border-radius:999px;border:0;cursor:pointer;box-shadow:0 8px 28px var(--green-glow),inset 0 1px 0 rgba(255,255,255,.3);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 12px 36px var(--green-glow)}
+.btn:active{transform:translateY(0)}
+.btn.sm{padding:10px 22px;font-size:.9rem}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 8px 28px var(--green-glow)}50%{box-shadow:0 8px 44px rgba(31,170,89,.9)}}
+
+/* Lights */
+.lights{display:flex;justify-content:space-around;height:34px;position:relative;z-index:3;overflow:hidden;margin-top:-1px}
+.lights::before{content:"";position:absolute;left:-2%;right:-2%;top:2px;height:14px;border-bottom:2px solid #333;border-radius:0 0 50% 50%}
+.lights b{width:12px;height:18px;border-radius:50% 50% 55% 55%;margin-top:9px;position:relative;animation:twinkle 2.2s ease-in-out infinite}
+.lights b:nth-child(4n+1){background:var(--red);box-shadow:0 0 14px 4px rgba(217,43,58,.7)}
+.lights b:nth-child(4n+2){background:var(--green);box-shadow:0 0 14px 4px rgba(31,170,89,.7);animation-delay:.5s}
+.lights b:nth-child(4n+3){background:#fff;box-shadow:0 0 14px 4px rgba(255,255,255,.6);animation-delay:1s}
+.lights b:nth-child(4n){background:var(--gold);box-shadow:0 0 14px 4px rgba(245,217,138,.6);animation-delay:1.5s}
+@keyframes twinkle{50%{opacity:.35}}
+
+/* Hero */
+.hero{position:relative;padding:56px 0 96px;background:radial-gradient(900px 480px at 78% 30%,rgba(31,170,89,.18),transparent 70%),radial-gradient(700px 420px at 10% 0,rgba(217,43,58,.16),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4.1rem);font-weight:800;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.sub{font-size:1.2rem;color:var(--muted);margin:20px 0 32px;max-width:520px}
+.fine{font-size:.82rem;color:#8d8d8d;margin-top:16px;max-width:460px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.tags span{font-size:.85rem;border:1px solid var(--line);background:var(--ink);padding:6px 14px;border-radius:999px;color:var(--muted)}
+
+/* Gift card graphic */
+.card-stage{display:grid;place-items:center;perspective:900px}
+.gcard{position:relative;width:min(420px,100%);aspect-ratio:1.6;border-radius:22px;background:linear-gradient(135deg,#17924d 0%,#0d5f31 55%,#0a3d21 100%);box-shadow:0 30px 70px rgba(0,0,0,.65),0 0 60px rgba(31,170,89,.35);transform:rotateY(-14deg) rotateX(6deg) rotate(-3deg);animation:float 6s ease-in-out infinite;overflow:hidden;padding:24px;display:flex;flex-direction:column;justify-content:space-between}
+@keyframes float{50%{transform:rotateY(-8deg) rotateX(3deg) rotate(-1deg) translateY(-12px)}}
+.gcard::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,transparent 0 22px,rgba(255,255,255,.04) 22px 24px)}
+.gcard::after{content:"";position:absolute;top:0;bottom:0;left:62%;width:46px;background:linear-gradient(90deg,var(--red-d),var(--red),var(--red-d));box-shadow:0 0 18px rgba(0,0,0,.4)}
+.gcard>*{position:relative;z-index:2}
+.gc-top{display:flex;justify-content:space-between;font-weight:600;font-size:.9rem;opacity:.95}
+.gc-amt{font-family:'Fraunces',serif;font-weight:800;font-size:clamp(3.4rem,11vw,5.2rem);line-height:1;text-shadow:0 4px 18px rgba(0,0,0,.4)}
+.gc-amt small{display:block;font:600 .95rem 'Figtree',sans-serif;opacity:.9;margin-top:6px}
+.gc-bot{font-size:.78rem;opacity:.85}
+.bow{position:absolute;z-index:4;left:calc(62% - 22px);top:-18px;width:90px;height:56px}
+
+/* Sections */
+section{position:relative;z-index:2}
+.pad{padding:84px 0}
+.alt{background:var(--ink);border-block:1px solid var(--line)}
+.head{text-align:center;max-width:640px;margin:0 auto 48px}
+.head h2{font-size:clamp(1.8rem,4vw,2.7rem);font-weight:800}
+.head p{color:var(--muted);margin-top:12px}
+.grid{display:grid;gap:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.step,.ben{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:30px 26px;transition:transform .25s,border-color .25s,box-shadow .25s}
+.step:hover,.ben:hover{transform:translateY(-6px);border-color:var(--green);box-shadow:0 14px 34px rgba(31,170,89,.18)}
+.num{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font:800 1.3rem 'Fraunces',serif;background:var(--red);box-shadow:0 0 18px rgba(217,43,58,.55);margin-bottom:18px}
+.step:nth-child(2) .num{background:var(--green);box-shadow:0 0 18px var(--green-glow)}
+.step:nth-child(3) .num{background:#fff;color:var(--black);box-shadow:0 0 18px rgba(255,255,255,.4)}
+.step h3,.ben h3{font-size:1.25rem;margin-bottom:8px}
+.step p,.ben p{color:var(--muted);font-size:.97rem}
+.ico{width:46px;height:46px;margin-bottom:16px;color:var(--green)}
+.ben:nth-child(even) .ico{color:var(--red)}
+
+/* FAQ */
+.faq{max-width:780px;margin:auto;display:grid;gap:12px}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .2s}
+.faq details[open]{border-color:var(--green)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 24px;font-weight:600;font-size:1.05rem;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.6rem;color:var(--green);transition:transform .25s;flex:none}
+.faq details[open] summary::after{transform:rotate(45deg);color:var(--red)}
+.faq .ans{padding:0 24px 22px;color:var(--muted)}
+
+/* CTA */
+.cta{text-align:center;background:radial-gradient(600px 300px at 50% 0,rgba(31,170,89,.22),transparent 70%),linear-gradient(180deg,#0f1a13,var(--black));border-top:1px solid var(--line)}
+.cta h2{font-size:clamp(1.9rem,4.6vw,3rem);font-weight:800;margin-bottom:14px}
+.cta p{color:var(--muted);max-width:560px;margin:0 auto 30px}
+
+/* Footer */
+footer{background:#000;border-top:1px solid var(--line);padding:46px 0 30px;position:relative;z-index:2;font-size:.88rem;color:#9a9a9a}
+.flinks{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:center;margin-bottom:24px}
+.flinks button{background:none;border:0;color:#fff;font:600 .92rem 'Figtree',sans-serif;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.flinks button:hover{color:var(--green)}
+.disc{max-width:860px;margin:0 auto;display:grid;gap:10px;text-align:center}
+.disc strong{color:#d6d6d6}
+.copy{text-align:center;margin-top:22px;color:#6f6f6f}
+
+/* Dialog */
+dialog{margin:auto;width:min(620px,92%);max-height:82vh;overflow:auto;background:var(--panel);color:#fff;border:1px solid var(--line);border-radius:18px;padding:30px}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+dialog h3{font-size:1.5rem;margin-bottom:14px}
+dialog p{color:var(--muted);margin-bottom:12px;font-size:.95rem}
+dialog .btn{margin-top:10px}
+
+/* Responsive */
+@media(max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;text-align:center}
+  .sub,.fine{margin-inline:auto}
+  .tags{justify-content:center}
+  .g3{grid-template-columns:1fr}
+  .g4{grid-template-columns:1fr 1fr}
+  .card-stage{order:-1}
+}
+@media(max-width:760px){
+  .burger{display:block}
+  .menu{position:absolute;top:62px;left:0;right:0;background:var(--black);border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:8px 0 18px;display:none}
+  .menu.open{display:flex}
+  .menu li{width:100%;text-align:center}
+  .menu a{display:block;padding:14px}
+  .menu .btn{display:inline-flex;margin-top:6px}
+}
+@media(max-width:520px){
+  .g4{grid-template-columns:1fr}
+  .btn{width:100%;padding:18px 20px}
+  .pad{padding:60px 0}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  #snow{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="notice">Promotional offer. This site may earn a commission for qualifying actions. U.S. residents only.</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo"><i aria-hidden="true">🎄</i> Holiday Gift Rewards</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <ul class="menu" id="menu">
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#benefits">Benefits</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#" class="btn sm" data-cta>Get started</a></li>
+    </ul>
+  </div>
+</header>
+
+<div class="lights" aria-hidden="true" id="lights"></div>
+<div id="snow" aria-hidden="true"></div>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Win a <em>$750</em> Christmas Shopping Gift Card!</h1>
+      <p class="sub">Get a chance to win a $750 shopping gift card this Christmas.</p>
+      <a href="#" class="btn pulse" data-cta>GET STARTED NOW</a>
+      <p class="fine">No purchase necessary. Eligibility and official promotion terms apply.</p>
+      <div class="tags"><span>Online entry</span><span>U.S. residents</span><span>Takes about a minute</span></div>
+    </div>
+    <div class="card-stage">
+      <div class="gcard" role="img" aria-label="$750 Christmas shopping gift card graphic">
+        <svg class="bow" viewBox="0 0 90 56" aria-hidden="true"><path d="M45 34C30 52 4 50 4 30 4 10 28 8 45 30Z" fill="#d92b3a" stroke="#a81a28" stroke-width="2"/><path d="M45 34C60 52 86 50 86 30 86 10 62 8 45 30Z" fill="#d92b3a" stroke="#a81a28" stroke-width="2"/><circle cx="45" cy="32" r="9" fill="#f04555"/></svg>
+        <div class="gc-top"><span>🎁 Christmas Shopping</span><span>Gift Card</span></div>
+        <div class="gc-amt">$750<small>Holiday shopping gift card</small></div>
+        <div class="gc-bot">Prize details and eligibility are set by the official promotion terms.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="pad alt">
+  <div class="wrap">
+    <div class="head"><h2>How It Works</h2><p>Three simple steps to enter.</p></div>
+    <div class="grid g3">
+      <div class="step"><div class="num">1</div><h3>Click the Get Started button</h3><p>Tap any green button on this page to open the official offer page.</p></div>
+      <div class="step"><div class="num">2</div><h3>Follow the offer instructions</h3><p>Follow the on-screen instructions and submit valid information, such as your email and ZIP code.</p></div>
+      <div class="step"><div class="num">3</div><h3>Complete the required steps</h3><p>Finish the required steps on the offer page to be entered for a chance to win.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="benefits" class="pad">
+  <div class="wrap">
+    <div class="head"><h2>Why Enter This Holiday Promotion</h2><p>A straightforward way to go after a little extra Christmas shopping budget.</p></div>
+    <div class="grid g4">
+      <div class="ben"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 13h18M12 8c-2-5-7-4-6 0M12 8c2-5 7-4 6 0"/></svg><h3>A chance to win</h3><p>Entries get a chance at a $750 shopping gift card.</p></div>
+      <div class="ben"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><h3>Simple process</h3><p>A short, guided entry with clear instructions.</p></div>
+      <div class="ben"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><h3>Online participation</h3><p>Enter from your phone, tablet, or computer.</p></div>
+      <div class="ben"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l1 13H5L6 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><h3>Christmas shopping</h3><p>Built around the holiday shopping season.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="pad alt">
+  <div class="wrap">
+    <div class="head"><h2>Frequently Asked Questions</h2></div>
+    <div class="faq">
+      <details><summary>How can I participate?</summary><div class="ans">Click any green button on this page, follow the instructions on the offer page, and submit valid information. Complete the required steps to be entered.</div></details>
+      <details><summary>Is the gift card guaranteed?</summary><div class="ans">No. This is a chance to win, not a guaranteed prize. Completing the steps does not guarantee that you will win. Review the official promotion terms for full details.</div></details>
+      <details><summary>Who can participate?</summary><div class="ans">This promotion is intended for residents of the United States. Age and other eligibility requirements are listed in the official promotion terms.</div></details>
+      <details><summary>Is this offer available outside the USA?</summary><div class="ans">No. This offer is targeted to U.S. residents only. Entries from outside the United States may not qualify.</div></details>
+      <details><summary>How does the winner get selected?</summary><div class="ans">Winner selection is handled by the promotion sponsor according to the official terms. This page does not select winners. See the sponsor's terms on the offer page for the selection method.</div></details>
+    </div>
+  </div>
+</section>
+
+<section class="pad cta">
+  <div class="wrap">
+    <h2>Ready for a Chance to Win $750?</h2>
+    <p>Enter online in a few minutes. No purchase necessary. Eligibility and official promotion terms apply.</p>
+    <a href="#" class="btn pulse" data-cta>PARTICIPATE NOW</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="flinks">
+      <button data-doc="privacy">Privacy Policy</button>
+      <button data-doc="terms">Terms &amp; Conditions</button>
+      <button data-doc="contact">Contact Us</button>
+      <button data-doc="affiliate">Affiliate Disclosure</button>
+    </div>
+    <div class="disc">
+      <p><strong>Promotional offer disclosure:</strong> This website promotes a third-party offer and is not the sponsor or administrator of the promotion. We may earn a commission when visitors complete qualifying actions through our links.</p>
+      <p>No purchase necessary. A chance to win is not a guarantee of winning. Prize, eligibility, and entry details are governed by the official promotion terms on the offer page. Offer is for U.S. residents only. Gift card brands are not affiliated with or endorsing this site.</p>
+    </div>
+    <p class="copy">&copy; <span id="yr"></span> Holiday Gift Rewards. All rights reserved.</p>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dt">
+  <h3 id="dt"></h3>
+  <div id="db"></div>
+  <button class="btn sm" id="dclose" type="button">Close</button>
+</dialog>
+
+<script>
+// ===== Replace this with your AdBlueMedia tracking URL =====
+const OFFER_LINK = "https://via.hoprly.com/a?p=o0J7zZ4NPgXO9zq&o=f0J8XfWNHbYqdP8&s1=SUBID1HERE&s2=SUBID2HERE";
+// ===========================================================
+
+(function(){
+  // Connect every CTA to OFFER_LINK
+  document.querySelectorAll('[data-cta]').forEach(function(el){
+    el.setAttribute('href', OFFER_LINK);
+    el.setAttribute('target', '_blank');
+    el.setAttribute('rel', 'sponsored noopener noreferrer');
+  });
+
+  // Mobile menu
+  var burger = document.getElementById('burger'), menu = document.getElementById('menu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){ menu.classList.remove('open'); burger.setAttribute('aria-expanded','false'); }
+  });
+
+  // String lights
+  var lights = document.getElementById('lights'), n = Math.min(40, Math.floor(window.innerWidth/38)), s = '';
+  for(var i=0;i<n;i++) s += '<b></b>';
+  lights.innerHTML = s;
+
+  // Snowflakes (lightweight)
+  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    var snow = document.getElementById('snow'), count = window.innerWidth < 600 ? 18 : 36;
+    for(var j=0;j<count;j++){
+      var f = document.createElement('span');
+      f.className = 'flake';
+      f.textContent = Math.random() > .5 ? '❄' : '•';
+      f.style.left = Math.random()*100 + 'vw';
+      f.style.fontSize = (8 + Math.random()*14) + 'px';
+      f.style.opacity = (.3 + Math.random()*.6).toFixed(2);
+      f.style.animationDuration = (9 + Math.random()*12) + 's';
+      f.style.animationDelay = (-Math.random()*20) + 's';
+      f.style.setProperty('--dx', (Math.random()*80 - 40) + 'px');
+      snow.appendChild(f);
+    }
+  }
+
+  // Footer documents (edit the placeholder text before launch)
+  var docs = {
+    privacy: ['Privacy Policy', '<p>We respect your privacy. This page does not collect personal information itself. When you click through to the offer, any information you submit is collected by the offer sponsor or its network under their own privacy policy.</p><p>This site may use standard analytics and cookies to measure traffic. Replace this text with your full privacy policy before launch.</p>'],
+    terms: ['Terms & Conditions', '<p>This page is an informational promotion for a third-party offer. We do not run the promotion, select winners, or award prizes. No purchase necessary. A chance to win is not a guarantee of winning. Eligibility, entry requirements, and prize details are set out in the official promotion terms provided by the sponsor.</p><p>Replace this text with your full terms before launch.</p>'],
+    contact: ['Contact Us', '<p>Questions about this website? Email us at <strong>contact@yourdomain.com</strong>.</p><p>For questions about the promotion itself, prizes, or winner selection, please contact the promotion sponsor listed in the official terms.</p>'],
+    affiliate: ['Affiliate Disclosure', '<p>This website contains affiliate links. If you click a link and complete a qualifying action, we may earn a commission from the advertiser or network at no extra cost to you.</p><p>This compensation does not guarantee that you will win any prize. We are not the sponsor of the promotion.</p>']
+  };
+  var dlg = document.getElementById('dlg');
+  document.querySelectorAll('[data-doc]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var d = docs[b.getAttribute('data-doc')];
+      document.getElementById('dt').textContent = d[0];
+      document.getElementById('db').innerHTML = d[1];
+      if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');
+    });
+  });
+  document.getElementById('dclose').addEventListener('click', function(){ dlg.close ? dlg.close() : dlg.removeAttribute('open'); });
+  dlg.addEventListener('click', function(e){ if(e.target === dlg) dlg.close(); });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
